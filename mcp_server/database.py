@@ -36,12 +36,11 @@ def save_task(task:dict)->None:
     try:
         conn.execute("""
                      INSERT INTO tasks(
-                         task_id , title, description, status, priority
+                         title, description, status, priority
                      )
-                     VALUES(?,?,?,?,?)
+                     VALUES(?,?,?,?)
         """,
         (
-            task["task_id"],
             task["title"],
             task["description"],
             task["status"],
