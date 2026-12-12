@@ -1,0 +1,10 @@
+langchain
+langchain-google-genai
+langgraph
+deepeval
+pydantic
+python-dotenv
+langchain-groq
+asyncio
+fastmcp
+langchain[mcp]
