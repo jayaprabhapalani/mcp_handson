@@ -26,9 +26,9 @@ async def create_task_using_mcp():
         )
         
         
-        print(response)
+        print(response.data)
         print("client executed the tool create_task_using_mcp()")
-    return response
+    return response.data
 
 async def update_task_using_mcp():
     print("=============================================================================")
@@ -43,9 +43,9 @@ async def update_task_using_mcp():
         )
         
         
-        print(response)
+        print(response.data)
         print("client executed the tool update_task_using_mcp()")
-    return response
+    return response.data
 
 async def get_all_task_using_mcp():
     print("=============================================================================")
@@ -57,9 +57,9 @@ async def get_all_task_using_mcp():
         )
         
         
-        print(response)
+        print(response.data)
         print("client executed the tool get_all_task_using_mcp")
-    return response
+    return response.data
 
 async def get_task_using_mcp():
     print("=============================================================================")
@@ -73,9 +73,9 @@ async def get_task_using_mcp():
         )
         
         
-        print(response)
+        print(response.data)
         print("client executed the tool get_task_using_mcp()")
-    return response
+    return response.data
 
 
 if __name__=="__main__":
